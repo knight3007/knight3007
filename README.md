@@ -10,7 +10,7 @@
   <a href="https://www.credly.com/users/knight3007"><img alt="Credly" src="https://img.shields.io/badge/Credly-Verified_badges-FF6B00?logo=credly&logoColor=white"></a>
 </p>
 
-Fourth-year **Computer Networks and Data Communications** student at the **University of Information Technology (UIT)**. I build **embedded IoT systems**, **enterprise network infrastructure** and **cloud security automation**, and I research **Edge AI** and **UAV cybersecurity**.
+Fourth-year **Computer Networks and Data Communications** student at the **University of Information Technology (UIT)**. Hands-on experience with **embedded IoT**, **network design** and **cloud security automation** through university projects; interested in **Edge AI** and **UAV cybersecurity**.
 
 > 🔎 **Open to internships:** IoT / Embedded Systems · Network Engineering · Cloud Infrastructure
 
